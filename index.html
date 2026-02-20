@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Форма реєстрації</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Форма реєстрації</h1>
+    <p class="subtitle">Заповніть поля, щоб створити акаунт</p>
+
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="name">Ім’я</label>
+        <input id="name" name="name" type="text" placeholder="Напр. Андрій" />
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" />
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password" placeholder="Мінімум 6 символів" />
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">Підтвердження пароля</label>
+        <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Повторіть пароль" />
+        <small class="error" id="confirmPasswordError"></small>
+      </div>
+
+      <button class="btn" type="submit">Зареєструватися</button>
+
+      <div class="result" id="result" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
